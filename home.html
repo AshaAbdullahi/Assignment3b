@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Assignment 2 — Profile & Contact</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Asha Abdullahi Mohamed</h1>
+      <p class="tagline">Subtitling · Translation · Video Editing</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card profile">
+      <h2>About Me</h2>
+      <div class="profile-wrap">
+        <img src="images/download1.jpeg" alt="Portrait of Asha" class="avatar">
+        <div class="bio">
+          <p>I am a translator and subtitler with experience working on community projects and media for education.</p>
+          <h3>Skills</h3>
+          <ul class="skill-list">
+            <li>English & Somali translation</li>
+            <li>Subtitling (SubtitlingHorse, CapCut)</li>
+            <li>Video editing basics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Education & Experience</h2>
+      <table class="info-table">
+        <thead>
+          <tr><th>Year</th><th>Institution / Role</th><th>Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>2015–2019</td><td>Bushra High School</td><td>KCSE B-</td></tr>
+          <tr><td>2021</td><td>FilmAid (Data Clerk)</td><td>COVID-19 awareness & data collection</td></tr>
+          <tr><td>2020–2022</td><td>UNHCR (Translator)</td><td>English–Somali translation</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card contact-card">
+      <h2>Contact Me</h2>
+      <form id="contact-form">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="subject">Subject</label>
+        <input id="subject" name="subject" type="text">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Address: Dadaab - Hagadera • Phone: +254754595968 • Email: sitihamabdullahim@gmail.com</p>
+  </footer>
+</body>
+</html>
